@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Registration | SkillUp Academy</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #FAF7FF;
+            color: #35234A;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #54218A;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 700px;
+            margin: 25px auto;
+            padding: 20px;
+        }
+
+        fieldset {
+            background-color: white;
+            border: 1px solid #D9C5F0;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        legend {
+            color: #7138B5;
+            font-weight: bold;
+        }
+
+        label {
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            margin-top: 5px;
+            padding: 9px;
+            max-width: 100%;
+        }
+
+        footer {
+            background-color: #352047;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .submit-button {
+            background-color: #7138B5;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>SkillUp Academy</h1>
+
+        <p>Start Your Learning Journey With Us!</p>
+
+    </header>
+
+
+    <main>
+
+        <h2>Student Registration Form</h2>
+
+        <p>
+            Complete the form below to express your interest
+            in joining one of our courses.
+        </p>
+
+
+        <form action="#" method="post">
+
+            <!-- Personal Details -->
+
+            <fieldset>
+
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name:</label><br>
+
+                <input type="text" id="fullname" name="fullname"
+                    placeholder="Enter your full name" required>
+
+                <br><br>
+
+                <label for="email">Email Address:</label><br>
+
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
+
+                <br><br>
+
+                <label for="phone">Phone Number:</label><br>
+
+                <input type="tel" id="phone" name="phone"
+                    placeholder="Enter your phone number"
+                    pattern="[0-9]{10}" required>
+
+                <br><br>
+
+                <label for="dob">Date of Birth:</label><br>
+
+                <input type="date" id="dob" name="dob">
+
+                <br><br>
+
+                <label>Gender:</label><br>
+
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+
+            </fieldset>
+
+
+            <!-- Education Details -->
+
+            <fieldset>
+
+                <legend>Educational Information</legend>
+
+                <label for="qualification">Highest Qualification:</label><br>
+
+                <select id="qualification" name="qualification" required>
+
+                    <option value="">Select Qualification</option>
+                    <option value="school">School</option>
+                    <option value="diploma">Diploma</option>
+                    <option value="ug">Undergraduate</option>
+                    <option value="pg">Postgraduate</option>
+                    <option value="other">Other</option>
+
+                </select>
+
+                <br><br>
+
+                <label for="college">School / College Name:</label><br>
+
+                <input type="text" id="college" name="college"
+                    placeholder="Enter institution name">
+
+            </fieldset>
+
+
+            <!-- Course Details -->
+
+            <fieldset>
+
+                <legend>Course Selection</legend>
+
+                <label for="course">Choose Your Course:</label><br>
+
+                <select id="course" name="course" required>
+
+                    <option value="">Select a Course</option>
+                    <option value="web">Web Development</option>
+                    <option value="uiux">UI/UX Design</option>
+                    <option value="java">Java Programming</option>
+
+                </select>
+
+                <br><br>
+
+                <label>Preferred Learning Mode:</label><br>
+
+                <input type="radio" id="online" name="mode" value="Online">
+                <label for="online">Online</label>
+
+                <input type="radio" id="offline" name="mode" value="Offline">
+                <label for="offline">Offline</label>
+
+                <br><br>
+
+                <label for="startdate">Preferred Start Date:</label><br>
+
+                <input type="date" id="startdate" name="startdate">
+
+            </fieldset>
+
+
+            <!-- Additional Information -->
+
+            <fieldset>
+
+                <legend>Additional Information</legend>
+
+                <label for="reason">Why do you want to join this course?</label>
+
+                <br>
+
+                <textarea id="reason" name="reason"
+                    rows="5" cols="45"
+                    placeholder="Tell us about your learning goals..."></textarea>
+
+                <br><br>
+
+                <input type="checkbox" id="terms" name="terms" required>
+
+                <label for="terms">
+                    I agree to the registration terms and conditions.
+                </label>
+
+            </fieldset>
+
+
+            <!-- Form Buttons -->
+
+            <input type="submit" value="Submit Registration"
+                class="submit-button">
+
+            <input type="reset" value="Clear Form">
+
+        </form>
+
+
+        <p>
+            <a href="index.html">← Back to Home</a>
+        </p>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>SkillUp Academy</p>
+
+        <p>© 2026 All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
+```
